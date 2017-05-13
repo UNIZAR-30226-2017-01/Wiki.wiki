@@ -487,7 +487,7 @@ Via: 1.1 vegur
     }
   ]
 }
-
+```
 ### GET [Search] without relaxing cup of cafe con leche
 #### Request
 
