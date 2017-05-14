@@ -78,7 +78,7 @@ Via: 1.1 vegur
 
 {"id":2,"name":"admin","password":"admin"}
 ```
-### Create a new user
+### Upgrade user password
 #### [PUT] /api/user
 ##### Request
 ```json
