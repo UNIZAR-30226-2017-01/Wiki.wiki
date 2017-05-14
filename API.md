@@ -78,6 +78,25 @@ Via: 1.1 vegur
 
 {"id":2,"name":"admin","password":"admin"}
 ```
+### Create a new user
+#### [PUT] /api/user
+##### Request
+```json
+-H "Content-Type: application/json"
+-body {"name":"test","password":"1234"}
+```
+##### Response
+```json
+HTTP/1.1 200 OK
+Date: Sat, 01 Apr 2017 18:43:41 GMT
+Connection: keep-alive
+Content-Type: application/json
+Content-Length: 42
+Server: Jetty(9.0.6.v20130930)
+Via: 1.1 vegur
+
+{"id":2,"name":"test","password":"1234"}
+```
 ### Get recipes
 #### [GET] /api/recipes
 ##### Request
